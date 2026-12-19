@@ -76,10 +76,10 @@
 **下载链接**：[https://dl.google.com/release2/chrome/aduag6icgndolrdj5qgjz4gxyqcq_162.0.8226.0/162.0.8226.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/aduag6icgndolrdj5qgjz4gxyqcq_162.0.8226.0/162.0.8226.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x64
-**最新版本**：162.0.8225.1  
+**最新版本**：162.0.8226.1  
 **文件大小**：1.1 GB  
-**校验值（Sha256）**：157afeffba894dbc6cf6fa2ee4f8bc1b5ba0c61f3a72a8638365d39f8f4b4250  
-**下载链接**：[https://dl.google.com/release2/chrome/aci2vc6q7gjf55k444jusyeukfma_162.0.8225.1/162.0.8225.1_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/aci2vc6q7gjf55k444jusyeukfma_162.0.8225.1/162.0.8225.1_chrome_installer_uncompressed.exe)  
+**校验值（Sha256）**：56b939ea3baadff0b8c4a74b795c6985d817471af448172100d99cbef0f1a124  
+**下载链接**：[https://dl.google.com/release2/chrome/lkuqmt2przhr2wdyjitqgswydy_162.0.8226.1/162.0.8226.1_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/lkuqmt2przhr2wdyjitqgswydy_162.0.8226.1/162.0.8226.1_chrome_installer_uncompressed.exe)  
 
 ## win canary arm64
 **最新版本**：162.0.8226.0  
